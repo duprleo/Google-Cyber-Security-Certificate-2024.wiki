@@ -11,3 +11,6 @@ The IT manager starts by implementing the National Institute of Standards and Te
 Your task is to review the IT manager’s scope, goals, and risk assessment report. Then, perform an internal audit by completing a controls and compliance checklist. 
 [UlCuw8LhSSqoHh2mqEAU0g_a1ed3f7f746c4071ae68b52dd07e4df1_Control-categories.docx](https://github.com/duprleo/Google-Cyber-Security-Certificate-2024/files/13818563/UlCuw8LhSSqoHh2mqEAU0g_a1ed3f7f746c4071ae68b52dd07e4df1_Control-categories.docx)
 [Cf51n9nbSD68ZTB5tTf3sA_a7545121c27b41a2b32db66f1cde7bf1_Botium-Toys-Scope-goals-and-risk-assessment-report.docx](https://github.com/duprleo/Google-Cyber-Security-Certificate-2024/files/13818564/Cf51n9nbSD68ZTB5tTf3sA_a7545121c27b41a2b32db66f1cde7bf1_Botium-Toys-Scope-goals-and-risk-assessment-report.docx)
+
+
+[Controls and compliance checklist exemplar.docx](https://github.com/duprleo/Google-Cyber-Security-Certificate-2024/files/13818639/Controls.and.compliance.checklist.exemplar.docx)
